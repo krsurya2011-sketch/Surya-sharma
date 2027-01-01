@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy New Year 2027</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: linear-gradient(135deg, #090979, #020024, #4b0082);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            color: white;
+            overflow: hidden;
+        }
+
+        .container {
+            z-index: 1;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 45px;
+            color: gold;
+            text-shadow: 0 0 15px orange,
+                         0 0 30px yellow;
+            animation: glow 1.5s infinite alternate;
+        }
+
+        h2 {
+            color: #00ffff;
+            font-size: 30px;
+        }
+
+        p {
+            font-size: 20px;
+            color: pink;
+        }
+
+        @keyframes glow {
+            from { transform: scale(1); }
+            to { transform: scale(1.08); }
+        }
+
+        .firework {
+            position: absolute;
+            font-size: 35px;
+            animation: fly 3s infinite;
+        }
+
+        @keyframes fly {
+            0% { transform: translateY(100vh) rotate(0deg); }
+            100% { transform: translateY(-100vh) rotate(360deg); }
+        }
+
+        button {
+            background: gold;
+            color: black;
+            border: none;
+            padding: 12px 25px;
+            font-size: 18px;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="firework" style="left:10%">🎆</div>
+    <div class="firework" style="left:40%;animation-delay:1s">✨</div>
+    <div class="firework" style="left:75%;animation-delay:2s">🎇</div>
+    <div class="firework" style="left:90%;animation-delay:0.5s">🎉</div>
+
+    <div class="container">
+        <h1>🎆 HAPPY NEW YEAR 🎆</h1>
+        <h2>WELCOME 2027</h2>
+
+        <p>✨ May your dreams come true! ✨</p>
+        <p>❤️ May your life be full of happiness! ❤️</p>
+        <p>🌟 Wishing you success and joy! 🌟</p>
+
+        <button onclick="celebrate()">
+            Celebrate 🎉
+        </button>
+
+        <h2 id="message"></h2>
+    </div>
+
+    <script>
+        function celebrate() {
+            document.getElementById("message").innerHTML =
+                "🥳 Cheers to an amazing 2027! 🎊";
+        }
+    </script>
+
+</body>
+</html>
